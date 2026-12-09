@@ -1,0 +1,13 @@
+# large files: download or regenerate them (see README)
+ARAFA.json
+data/*.parquet
+models/
+checkpoints/
+*.zip
+results/*.npy
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/

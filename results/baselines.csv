@@ -1,0 +1,4 @@
+model,split,accuracy,macro_f1,f1_SUPPORTED,f1_REFUTED,f1_NEI
+Majority class,test,0.6116,0.253,0.759,0.0,0.0
+TF-IDF LR (claim only),test,0.5275,0.4641,0.6401,0.4432,0.3089
+TF-IDF LR (claim + evidence),test,0.5699,0.5017,0.6863,0.4446,0.3743

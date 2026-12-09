@@ -1,0 +1,15 @@
+# Tested with Python 3.12-3.13 (Google Colab, Kaggle). Notebooks 01-06 install what they need on Colab/Kaggle.
+torch==2.15.0
+transformers==5.24.1
+accelerate==1.16.0
+datasets==5.2.0
+sentence-transformers==6.3.0
+scikit-learn==1.9.1
+scipy==1.18.1
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+matplotlib==3.11.2
+nbformat
+jupyter
+gradio==6.33.0
