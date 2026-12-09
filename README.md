@@ -68,8 +68,8 @@ Notebook 04 reads `real/articles.csv` and `real/summaries.csv` and notebook 06 r
 ## Trained models
 
 The fine-tuned models (~540 MB each) are too large for GitHub:
-- `arabert_full` (main model): **[ADD SHARE LINK]**
-- `arabert_full_aug` (with synthetic hallucinations): **[ADD SHARE LINK]**
+- `arabert_full` (main model): [model_arabert_full.zip](https://drive.google.com/file/d/1MqDDLhperIQSa_sfNZUCON_Z4L9NHAvk/view?usp=sharing)
+- `arabert_full_aug` (with synthetic hallucinations): not kept; retrain it with notebook 05 then notebook 02 (steps 6 and 7 above). Its results are in `results/`.
 
 Unzip a model into `models/<name>/`, or retrain it with notebook 02 (steps 4 and 7 above).
 
