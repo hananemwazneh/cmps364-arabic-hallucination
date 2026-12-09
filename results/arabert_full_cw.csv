@@ -1,0 +1,2 @@
+model,split,accuracy,macro_f1,f1_SUPPORTED,f1_REFUTED,f1_NEI,train_n,class_weights,epochs,lr,max_len
+arabert_full_cw,test,0.8314,0.7866,0.878,0.8816,0.6002,145342,True,2,0.0,256

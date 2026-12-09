@@ -1,0 +1,2 @@
+model,split,accuracy,macro_f1,f1_SUPPORTED,f1_REFUTED,f1_NEI,synth_nei_recall,train_file,train_n,class_weights,epochs,lr,max_len
+arabert_full_aug,test,0.8643321220129941,0.8008393191321551,0.9111296044851299,0.8900011640088464,0.6013871889024888,0.998,train_aug.parquet,161342,False,2,2e-05,256

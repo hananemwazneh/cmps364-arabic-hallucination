@@ -1,0 +1,2 @@
+model,split,accuracy,macro_f1,f1_SUPPORTED,f1_REFUTED,f1_NEI,train_n,epochs,lr,max_len
+AraBERTv2 fine-tuned,test,0.8483,0.7789,0.9,0.8636,0.5733,60000,2,0.0,256

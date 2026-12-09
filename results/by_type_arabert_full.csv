@@ -1,0 +1,8 @@
+type,n,accuracy,pct_refuted
+Relationship Reconfiguration,269,0.74,0.911
+Scope Refinement,1078,0.807,0.629
+Contextual Reframing,406,0.813,0.766
+Original (not mutated),13136,0.869,0.0
+Quantitative Precision,857,0.874,0.924
+Qualitative Shift,929,0.878,0.945
+Temporal Nuance,1472,0.882,0.912

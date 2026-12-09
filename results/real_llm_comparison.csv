@@ -1,0 +1,4 @@
+LLM,sentences,summaries,human: % hallucinated,CI low,CI high,human: % contradicted,human: % unverifiable,human: % summaries with ≥1 hallucination,checker: % hallucinated
+Gemini,156,30,0.09,0.049,0.134,0.051,0.038,0.4,0.167
+Fanar,98,30,0.051,0.011,0.092,0.01,0.041,0.167,0.031
+ChatGPT,184,30,0.049,0.016,0.088,0.0,0.049,0.2,0.109
